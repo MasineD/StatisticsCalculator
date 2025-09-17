@@ -1,87 +1,50 @@
-# Welcome to React Router!
+# Project Description
+    This forms part of the certification projects for JavaScript Algorithms and Data Structures offered by freeCodeCamp https://www.freecodecamp.org/learn/ . It is focused on creating a Statictics Calculator to perform basic statistical calculations such as the mean, median, mode, range, standard deviation, variance, highest, and lowest digit from a range or set of numbers. For additional features, the following were added.
+        1)Probability(i.e determining the probability of randomly selecting a digit from the set)
+        2)Quartile 1
+        3)InterQuartile Range
+        4)Quartile 3
+    For other extra features, basic arithmetic operations such as addition, subtraction, division, and multiplication will be implemented at a later stage.
+# Stack
+    To accomplish this project, I used:
+        1)ReactJS
+        2)CSS
+        3)TypeScript
+    and:
+        1)Visual Studio Code as a tool to write the code
+    For learning purposes, I am looking forward to styling the project using the following stack:
+        1)TailwindCSS
+# Folder Structure
+    The folder structure is as follows:
+        1)StatisticsCalculator
+            |--StatisticsCalculator
+                |--.react-router
+                |--app (i.e contains all the ReactJS, CSS, and TypeScript files)
+                |--node_modules
+                |--public
 
-A modern, production-ready template for building full-stack React applications using React Router.
+# Running the Project
+    Click the link below to open the calculator in you browser:
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+    Follow the steps below to run the project
+        1)Copy the repository link https://github.com/MasineD/StatisticsCalculator.git from Github under the green CODE button. Or copy from this instruction.
+        2)Open Visual Studio Code on your computer, then a new terminal from the Terminal tab
+        3)Locate to the folder you need to store the project on by a sequence of cd commands
+        4)Once in your desired folder, enter the following git command
+            git clone copiedURL (i.e replace copiedURL with the link you copied from Github)
+        5)Install the dependencies:
+            ```bash
+                npm install
+            ```
+        6)Start the development server with HMR:
+            ```bash
+                npm run dev
+            ```
+            Your application will be available at `http://localhost:5173`.
 
-## Features
+# Project Stage
+    INCOMPLETE (i.e functionality for the arithmetic operations to be added)
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
-
-## Getting Started
-
-### Installation
-
-Install the dependencies:
-
-```bash
-npm install
-```
-
-### Development
-
-Start the development server with HMR:
-
-```bash
-npm run dev
-```
-
-Your application will be available at `http://localhost:5173`.
-
-## Building for Production
-
-Create a production build:
-
-```bash
-npm run build
-```
-
-## Deployment
-
-### Docker Deployment
-
-To build and run using Docker:
-
-```bash
-docker build -t my-app .
-
-# Run the container
-docker run -p 3000:3000 my-app
-```
-
-The containerized application can be deployed to any platform that supports Docker, including:
-
-- AWS ECS
-- Google Cloud Run
-- Azure Container Apps
-- Digital Ocean App Platform
-- Fly.io
-- Railway
-
-### DIY Deployment
-
-If you're familiar with deploying Node applications, the built-in app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-```
-├── package.json
-├── package-lock.json (or pnpm-lock.yaml, or bun.lockb)
-├── build/
-│   ├── client/    # Static assets
-│   └── server/    # Server-side code
-```
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever CSS framework you prefer.
-
----
-
-Built with ❤️ using React Router.
+# Developer details
+    Masine Donald
+    masinedonald@gmail.com
